@@ -3,7 +3,11 @@ name = "diet-handler"
 version = "0.1.0"
 description = "4-week veg fat-loss diet tracker + Blinkit perishable order generator"
 requires-python = ">=3.12"
-dependencies = []   # stdlib only
+dependencies = []   # core is stdlib only
+
+[project.optional-dependencies]
+# only needed for local Blinkit ordering (python -m diet_planner.blinkit_runner)
+order = ["mcp>=1.0"]
 
 [project.scripts]
 diet = "diet_planner.cli:main"

@@ -91,11 +91,40 @@ diet regen-plan                   # re-parse the DOCX after editing it
 
 (Without `pip install -e .`, prefix with `PYTHONPATH=src python -m diet_planner`.)
 
-## Placing the order (local, semi-auto)
+## Placing the order
 
-1. Install the Blinkit MCP: https://github.com/hereisSwapnil/blinkit-mcp
-   (Python 3.12+, `uv`, Playwright/Chromium).
-2. Register it with Claude Desktop (`claude_desktop_config.json`):
+Both methods build the cart and **stop before payment** — you pay in the Blinkit
+app. The order itself runs **on your machine** (the MCP needs a logged-in
+browser session + your phone for the OTP and UPI). It cannot run in GitHub
+Actions, and an Anthropic API key does not change that — the blocker is Blinkit
+login/payment, not AI.
+
+First clone the Blinkit MCP once (Python 3.12+, `uv`, Playwright/Chromium):
+
+```bash
+git clone https://github.com/hereisSwapnil/blinkit-mcp.git
+cd blinkit-mcp && uv sync && uv run playwright install chromium
+```
+
+### Option 1 — direct local runner (no Claude Desktop, no API key) ⭐
+
+```bash
+pip install -e ".[order]"            # adds the mcp client library
+diet order --days 3                  # generate output/order_spec.json
+# point at your clone (or set blinkit.mcp_dir in settings.json)
+export BLINKIT_MCP_DIR=/path/to/blinkit-mcp     # Windows: set BLINKIT_MCP_DIR=E:/blinkit-mcp
+python -m diet_planner.blinkit_runner           # interactive: confirm each product
+python -m diet_planner.blinkit_runner --auto    # auto-pick the best match
+```
+
+It launches the MCP, logs you in (type the OTP once — the session then
+persists), searches each item, adds it to your cart, prints the cart, and stops.
+No Anthropic API key is involved; product matching is done by simple keyword
+scoring (e.g. it picks "low fat paneer" over plain paneer).
+
+### Option 2 — Claude Desktop (if you use it)
+
+1. Register the MCP in `claude_desktop_config.json`:
 
    ```json
    {
@@ -109,13 +138,10 @@ diet regen-plan                   # re-parse the DOCX after editing it
      }
    }
    ```
-3. Run `diet order --days 3`. It writes `output/claude_prompt.txt`.
-4. Paste that prompt into Claude Desktop. Claude logs in (you provide the OTP),
-   sets location, searches each item, and adds it to the cart — then **stops**.
-5. Open the Blinkit app, review the cart, and pay.
-
-`output/order_spec.json` is the same cart in machine-readable form if you want
-to script against the MCP directly later.
+2. Run `diet order --days 3` (writes `output/claude_prompt.txt`).
+3. Paste that prompt into Claude Desktop. Claude logs in (you give the OTP),
+   sets location, searches each item, adds it to the cart — then **stops**.
+4. Open the Blinkit app, review the cart, and pay.
 
 ## GitHub Actions
 

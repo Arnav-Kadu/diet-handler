@@ -5,6 +5,7 @@
   "blinkit": {
     "phone": "REDACTED",
     "location": "Nagpur",
-    "address_hint": "REDACTED"
+    "address_hint": "REDACTED",
+    "mcp_dir": "E:/blinkit-mcp"
   }
 }
