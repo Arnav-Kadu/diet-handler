@@ -1,5 +1,20 @@
 # 🥗 diet-handler
 
+> ## ⚠️ Status: original goal not achievable — partially failed project
+>
+> The idea was a system that would **order groceries fully on my behalf**, hands-off,
+> so I'd never have to think about it. **That isn't possible**, because **Blinkit has
+> no official/direct API or MCP** for placing orders. The only available option is an
+> unofficial browser-automation MCP that still requires **manual steps every time**:
+> a **phone+OTP login** and **UPI payment approval on your phone**. Those can't be
+> automated away (and shouldn't be — they're account security), and they can't run in
+> the cloud (GitHub Actions). An API key does **not** fix this — the blocker is
+> Blinkit's login/payment, not AI.
+>
+> So this repo ended up as a **diet tracker + shopping-list/cart builder**, not an
+> auto-orderer. The planning is automatic; the actual ordering still has manual steps.
+> Given that, ordering by hand is honestly about as easy. Kept here for reference.
+
 Tracks where you are in a **4-week vegetarian fat-loss plan** and auto-builds a
 **Blinkit perishable order** for the next few days — the paneer, tofu, Greek
 yogurt, milk and fresh produce you don't keep stocked. Dry/bulk goods (dals,
