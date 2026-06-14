@@ -1,10 +1,10 @@
 {
-  "name": "Vedant",
+  "name": "Arnav",
   "start_date": "2026-06-15",
   "order_cadence_days": 3,
   "blinkit": {
-    "phone": "",
+    "phone": "REDACTED",
     "location": "Nagpur",
-    "address_hint": ""
+    "address_hint": "REDACTED"
   }
 }
