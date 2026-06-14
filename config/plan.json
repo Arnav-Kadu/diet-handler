@@ -1,0 +1,1480 @@
+{
+  "weeks": [
+    {
+      "name": "WEEK 1 – FOUNDATION",
+      "days": [
+        {
+          "day": "Monday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "6:30–8AM",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Black coffee or plain green tea — no sugar, no milk. Zero calories.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Greek yogurt 200g + 1 scoop whey + banana + 10 almonds",
+              "kcal": 400,
+              "protein": 50
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya chunk curry (100g dry) + moong dal 60g + brown rice 80g + cucumber salad",
+              "kcal": 620,
+              "protein": 58
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Paneer 100g (air fryer grilled) + lemon + chaat masala",
+              "kcal": 270,
+              "protein": 20
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Air fryer tofu 200g + 2 whole wheat chapati + stir-fry veggies (broccoli, bell pepper)",
+              "kcal": 520,
+              "protein": 38
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1810,
+            "protein": 166
+          }
+        },
+        {
+          "day": "Tuesday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "6:30–8AM",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Plain black coffee or green tea only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Whey protein 1 scoop + Greek yogurt 150g + 1 banana",
+              "kcal": 380,
+              "protein": 46
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Rajma (kidney beans 100g dry) + brown rice 80g + onion salad",
+              "kcal": 580,
+              "protein": 40
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Moong dal chilla x2 + mint chutney",
+              "kcal": 260,
+              "protein": 16
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Soya chunk bhurji + 2 chapati + spinach sabzi",
+              "kcal": 530,
+              "protein": 52
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1750,
+            "protein": 154
+          }
+        },
+        {
+          "day": "Wednesday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "6:30–8AM",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Plain black coffee or green tea only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Overnight oats 80g (prepped night before) + hung curd 100g + chia seeds 10g + 1 tsp honey",
+              "kcal": 450,
+              "protein": 26
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Paneer bhurji (150g paneer) + 2 chapati + mixed veg salad",
+              "kcal": 600,
+              "protein": 46
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Whey shake + 10 walnuts",
+              "kcal": 230,
+              "protein": 26
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Air fryer tofu tikka 200g + 1 cup masoor dal + salad",
+              "kcal": 490,
+              "protein": 48
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1770,
+            "protein": 146
+          }
+        },
+        {
+          "day": "Thursday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "6:30–8AM",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Plain black coffee or green tea only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Greek yogurt 200g + 1 scoop whey stirred in + 10 almonds",
+              "kcal": 320,
+              "protein": 44
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya chunk pulao (100g dry soya) + raita 150g + salad",
+              "kcal": 600,
+              "protein": 54
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Besan cheela x2 + apple",
+              "kcal": 290,
+              "protein": 14
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Rajma 150g cooked + 1 chapati + steamed broccoli 200g + toned milk 200ml",
+              "kcal": 500,
+              "protein": 36
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1710,
+            "protein": 148
+          }
+        },
+        {
+          "day": "Friday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "6:30–8AM",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Plain black coffee or green tea only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Whey shake 1 scoop + Greek yogurt 200g + 1 banana",
+              "kcal": 400,
+              "protein": 50
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Chickpea curry + brown rice 80g + cucumber raita",
+              "kcal": 590,
+              "protein": 38
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Paneer 100g grilled in air fryer + chaat masala",
+              "kcal": 270,
+              "protein": 20
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Tofu stir fry (200g) + 2 chapati + mixed veggies",
+              "kcal": 500,
+              "protein": 40
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1760,
+            "protein": 148
+          }
+        },
+        {
+          "day": "Saturday",
+          "is_gym": false,
+          "is_fast": true,
+          "meals": [
+            {
+              "slot": "Fast Window",
+              "time": "8PM–12PM",
+              "meal": "16:8 FAST",
+              "text": "No gym today. Rest day. Water, black coffee, green tea ONLY until 12PM.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "",
+              "time": "12:00 PM",
+              "meal": "Break Fast Meal",
+              "text": "Greek yogurt 200g + whey 1 scoop + banana + 10 almonds",
+              "kcal": 400,
+              "protein": 50
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya chunk curry + 1 cup dal + brown rice 80g + salad",
+              "kcal": 600,
+              "protein": 58
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Paneer 100g air fryer grilled + green chutney",
+              "kcal": 270,
+              "protein": 20
+            },
+            {
+              "slot": "",
+              "time": "7:30 PM",
+              "meal": "Dinner",
+              "text": "Tofu bhurji + 2 chapati + stir fry veggies",
+              "kcal": 520,
+              "protein": 42
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1790,
+            "protein": 170
+          }
+        },
+        {
+          "day": "Sunday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "6:30–8AM",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Plain black coffee or green tea only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Overnight oats 80g + hung curd 100g + fruits + chia seeds",
+              "kcal": 450,
+              "protein": 26
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Palak paneer (150g paneer) + 2 chapati + salad",
+              "kcal": 620,
+              "protein": 42
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Whey protein shake + 10 walnuts",
+              "kcal": 230,
+              "protein": 26
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Masoor dal 60g + brown rice 80g + air fryer soya nuggets 80g",
+              "kcal": 490,
+              "protein": 46
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1790,
+            "protein": 140
+          }
+        }
+      ]
+    },
+    {
+      "name": "WEEK 2 – MOMENTUM",
+      "days": [
+        {
+          "day": "Monday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only — black coffee or plain green tea.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Whey shake + Greek yogurt 150g + banana + 10 almonds",
+              "kcal": 380,
+              "protein": 46
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Tofu curry 200g + brown rice 80g + onion salad",
+              "kcal": 560,
+              "protein": 44
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Greek yogurt 200g + 1 tsp honey",
+              "kcal": 200,
+              "protein": 16
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Soya matar + 2 chapati + cucumber raita",
+              "kcal": 540,
+              "protein": 50
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1680,
+            "protein": 156
+          }
+        },
+        {
+          "day": "Tuesday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Oats 80g + milk 200ml + whey 0.5 scoop + 1 banana + chia 10g",
+              "kcal": 480,
+              "protein": 32
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Rajma + brown rice 80g + green salad + raita",
+              "kcal": 590,
+              "protein": 40
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Air fryer paneer cubes 100g + chaat masala",
+              "kcal": 270,
+              "protein": 20
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Masoor dal + 2 chapati + air fryer tofu 150g",
+              "kcal": 510,
+              "protein": 48
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1850,
+            "protein": 140
+          }
+        },
+        {
+          "day": "Wednesday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Greek yogurt parfait: 200g yogurt + oats 40g + 1 scoop whey + 1 fruit",
+              "kcal": 430,
+              "protein": 40
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Paneer tikka (150g, air fryer) + brown rice 60g + dal",
+              "kcal": 620,
+              "protein": 48
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Boiled chickpeas 150g + lemon + salt",
+              "kcal": 220,
+              "protein": 14
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Soya keema + 2 chapati + stir fry spinach",
+              "kcal": 510,
+              "protein": 50
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1780,
+            "protein": 152
+          }
+        },
+        {
+          "day": "Thursday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Oats 80g + peanut butter 1.5 tbsp + milk 200ml + whey 0.5 scoop",
+              "kcal": 540,
+              "protein": 34
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Chickpea spinach curry + brown rice 80g + raita",
+              "kcal": 590,
+              "protein": 36
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Paneer 100g + cucumber + lemon",
+              "kcal": 270,
+              "protein": 20
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Tofu + broccoli air fry + 2 chapati + moong dal",
+              "kcal": 490,
+              "protein": 46
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1890,
+            "protein": 136
+          }
+        },
+        {
+          "day": "Friday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Moong dal chilla x3 + hung curd 100g + whey 0.5 scoop",
+              "kcal": 460,
+              "protein": 36
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya biryani (80g soya) + raita + salad",
+              "kcal": 570,
+              "protein": 46
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Greek yogurt 200g + chia 10g",
+              "kcal": 215,
+              "protein": 17
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Rajma + 1 chapati + steamed broccoli + dal soup",
+              "kcal": 510,
+              "protein": 38
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1755,
+            "protein": 137
+          }
+        },
+        {
+          "day": "Saturday",
+          "is_gym": false,
+          "is_fast": true,
+          "meals": [
+            {
+              "slot": "Fast Window",
+              "time": "8PM–12PM",
+              "meal": "16:8 FAST",
+              "text": "Rest day — no gym. Water, black coffee, plain green tea only until 12PM.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "",
+              "time": "12:00 PM",
+              "meal": "Break Fast Meal",
+              "text": "Whey shake + 200g Greek yogurt + 10 almonds",
+              "kcal": 390,
+              "protein": 48
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Rajma + brown rice 80g + onion raita",
+              "kcal": 590,
+              "protein": 40
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Air fryer tofu tikka 200g",
+              "kcal": 280,
+              "protein": 28
+            },
+            {
+              "slot": "",
+              "time": "7:30 PM",
+              "meal": "Dinner",
+              "text": "Soya chunk bhurji + 2 chapati + dal",
+              "kcal": 530,
+              "protein": 52
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1790,
+            "protein": 168
+          }
+        },
+        {
+          "day": "Sunday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Oats 80g + milk 200ml + banana + peanut butter 1 tbsp + whey 0.5 scoop",
+              "kcal": 530,
+              "protein": 34
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Paneer bhurji 150g + 2 chapati + cucumber salad",
+              "kcal": 600,
+              "protein": 44
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Boiled edamame 150g",
+              "kcal": 190,
+              "protein": 16
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Masoor dal + air fryer soya nuggets 80g + 1 chapati + veggies",
+              "kcal": 490,
+              "protein": 48
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1810,
+            "protein": 142
+          }
+        }
+      ]
+    },
+    {
+      "name": "WEEK 3 – INTENSITY",
+      "days": [
+        {
+          "day": "Monday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Overnight oats 80g + whey 1 scoop + almond milk 150ml + banana",
+              "kcal": 510,
+              "protein": 42
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya chunk do-pyaaza + dal + brown rice 80g",
+              "kcal": 620,
+              "protein": 56
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Greek yogurt 200g + 10 almonds",
+              "kcal": 230,
+              "protein": 18
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Tofu 200g air fry + 2 chapati + palak sabzi",
+              "kcal": 510,
+              "protein": 42
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1870,
+            "protein": 158
+          }
+        },
+        {
+          "day": "Tuesday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Whey shake + 1 banana + besan cheela x2",
+              "kcal": 490,
+              "protein": 36
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Chickpea masala + brown rice 80g + onion salad",
+              "kcal": 590,
+              "protein": 36
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Air fryer tofu tikka 150g + lemon",
+              "kcal": 215,
+              "protein": 22
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Soya keema + 2 chapati + moong dal soup",
+              "kcal": 530,
+              "protein": 52
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1825,
+            "protein": 146
+          }
+        },
+        {
+          "day": "Wednesday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Oats 80g + milk 200ml + peanut butter 1.5 tbsp + whey 0.5 scoop",
+              "kcal": 540,
+              "protein": 34
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Paneer tikka masala 150g + 2 chapati + raita",
+              "kcal": 640,
+              "protein": 46
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Greek yogurt 200g + chia 10g",
+              "kcal": 215,
+              "protein": 17
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Rajma 150g cooked + 1 chapati + broccoli air fry",
+              "kcal": 480,
+              "protein": 34
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1875,
+            "protein": 131
+          }
+        },
+        {
+          "day": "Thursday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Moong dal chilla x3 + hung curd 100g dip + 1 fruit",
+              "kcal": 410,
+              "protein": 28
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya pulao 80g + masoor dal + cucumber raita",
+              "kcal": 580,
+              "protein": 50
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Paneer 100g + lemon + chaat masala + whey shake",
+              "kcal": 450,
+              "protein": 45
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Air fryer tofu 200g + 2 chapati + spinach stir fry",
+              "kcal": 520,
+              "protein": 42
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1960,
+            "protein": 165
+          }
+        },
+        {
+          "day": "Friday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Greek yogurt 200g + oats 40g + banana + 1 tsp honey + whey 0.5 scoop",
+              "kcal": 450,
+              "protein": 32
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Tofu stir fry + brown rice 80g + dal + salad",
+              "kcal": 570,
+              "protein": 48
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Boiled chickpeas 150g + seasoning",
+              "kcal": 220,
+              "protein": 14
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Soya bhurji + 2 chapati + mixed veg sabzi",
+              "kcal": 540,
+              "protein": 50
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1780,
+            "protein": 144
+          }
+        },
+        {
+          "day": "Saturday",
+          "is_gym": false,
+          "is_fast": true,
+          "meals": [
+            {
+              "slot": "Fast Window",
+              "time": "8PM–12PM",
+              "meal": "16:8 FAST",
+              "text": "Rest day — no gym. Fast window: 8PM Friday → 12PM Saturday. Water, black coffee, plain green tea only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "",
+              "time": "12:00 PM",
+              "meal": "Break Fast Meal",
+              "text": "Whey shake + Greek yogurt 200g + 1 banana + almonds",
+              "kcal": 420,
+              "protein": 50
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Chickpea masala + brown rice 80g + raita",
+              "kcal": 580,
+              "protein": 36
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Air fryer paneer 100g + chutney",
+              "kcal": 270,
+              "protein": 20
+            },
+            {
+              "slot": "",
+              "time": "7:30 PM",
+              "meal": "Dinner",
+              "text": "Soya chunk curry + 2 chapati + dal",
+              "kcal": 530,
+              "protein": 52
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1800,
+            "protein": 158
+          }
+        },
+        {
+          "day": "Sunday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Oats 80g + milk + peanut butter + chia + 1 fruit + whey 0.5 scoop",
+              "kcal": 530,
+              "protein": 34
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Palak paneer 150g + brown rice 80g + salad",
+              "kcal": 620,
+              "protein": 44
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Whey shake + 10 walnuts",
+              "kcal": 230,
+              "protein": 26
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Rajma + masoor dal + 1 chapati + broccoli",
+              "kcal": 480,
+              "protein": 40
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1860,
+            "protein": 144
+          }
+        }
+      ]
+    },
+    {
+      "name": "WEEK 4 – PEAK",
+      "days": [
+        {
+          "day": "Monday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Overnight oats 80g + whey 1 scoop + mixed berries + banana",
+              "kcal": 510,
+              "protein": 42
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya chunk masala 100g dry + dal 60g + brown rice 80g",
+              "kcal": 640,
+              "protein": 60
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Greek yogurt 200g + chia 10g + 1 tsp honey + paneer 80g",
+              "kcal": 390,
+              "protein": 30
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Tofu 200g + 2 chapati + mixed stir fry veggies",
+              "kcal": 510,
+              "protein": 42
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 2050,
+            "protein": 174
+          }
+        },
+        {
+          "day": "Tuesday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Besan cheela x3 + hung curd 100g + 1 apple + whey 0.5 scoop",
+              "kcal": 470,
+              "protein": 36
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Rajma + brown rice 80g + raita + salad",
+              "kcal": 590,
+              "protein": 40
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Air fryer tofu tikka 150g + whey shake",
+              "kcal": 395,
+              "protein": 47
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Soya bhurji + 2 chapati + palak sabzi + dal",
+              "kcal": 530,
+              "protein": 52
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1985,
+            "protein": 175
+          }
+        },
+        {
+          "day": "Wednesday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Oats 80g + milk 200ml + peanut butter 2 tbsp + chia 10g + whey 0.5 scoop",
+              "kcal": 560,
+              "protein": 36
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Paneer tikka 150g + masoor dal + 1 chapati + salad",
+              "kcal": 610,
+              "protein": 50
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Boiled chickpeas 150g + lemon + cumin + salt",
+              "kcal": 220,
+              "protein": 14
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Tofu + broccoli stir fry + 2 chapati + moong dal",
+              "kcal": 480,
+              "protein": 44
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1870,
+            "protein": 144
+          }
+        },
+        {
+          "day": "Thursday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Greek yogurt 200g + oats 40g + 1 scoop whey + banana",
+              "kcal": 440,
+              "protein": 44
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya pulao (80g dry) + chickpeas 80g + raita 150g",
+              "kcal": 620,
+              "protein": 56
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Paneer 100g raw + chaat masala + lemon + whey shake",
+              "kcal": 450,
+              "protein": 45
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Rajma + 1 chapati + broccoli air fry + dal soup",
+              "kcal": 480,
+              "protein": 36
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1990,
+            "protein": 181
+          }
+        },
+        {
+          "day": "Friday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Whey shake + Greek yogurt 200g + moong dal chilla x2",
+              "kcal": 490,
+              "protein": 54
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Chickpea + spinach curry + brown rice 80g + raita",
+              "kcal": 590,
+              "protein": 36
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Air fryer paneer 100g + cucumber",
+              "kcal": 270,
+              "protein": 20
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Soya chunk do-pyaaza + 2 chapati + stir fry veggies",
+              "kcal": 540,
+              "protein": 52
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1890,
+            "protein": 162
+          }
+        },
+        {
+          "day": "Saturday",
+          "is_gym": false,
+          "is_fast": true,
+          "meals": [
+            {
+              "slot": "Fast Window",
+              "time": "8PM–12PM",
+              "meal": "16:8 FAST",
+              "text": "Final fast of the program! Rest day — no gym. Water, black coffee, plain green tea only until 12PM. You've got this!",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "",
+              "time": "12:00 PM",
+              "meal": "Break Fast Meal",
+              "text": "Whey + Greek yogurt 200g + 1 banana + 10 almonds",
+              "kcal": 420,
+              "protein": 50
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Soya chunk masala + brown rice 80g + raita",
+              "kcal": 600,
+              "protein": 56
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Air fryer tofu 150g + green chutney",
+              "kcal": 215,
+              "protein": 22
+            },
+            {
+              "slot": "",
+              "time": "7:30 PM",
+              "meal": "Dinner",
+              "text": "Paneer bhurji + 2 chapati + dal + salad",
+              "kcal": 570,
+              "protein": 46
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1805,
+            "protein": 174
+          }
+        },
+        {
+          "day": "Sunday",
+          "is_gym": true,
+          "is_fast": false,
+          "meals": [
+            {
+              "slot": "Pre-Gym",
+              "time": "Pre-Gym",
+              "meal": "Black Coffee / Green Tea",
+              "text": "Zero cal only.",
+              "kcal": 0,
+              "protein": 0
+            },
+            {
+              "slot": "Post-Gym",
+              "time": "11:30 AM",
+              "meal": "🥇 Recovery Meal",
+              "text": "Oats 80g + milk 200ml + whey 1 scoop + peanut butter + banana",
+              "kcal": 580,
+              "protein": 44
+            },
+            {
+              "slot": "",
+              "time": "2:30 PM",
+              "meal": "Lunch",
+              "text": "Palak paneer 150g + brown rice 80g + salad + raita",
+              "kcal": 640,
+              "protein": 44
+            },
+            {
+              "slot": "",
+              "time": "5:30 PM",
+              "meal": "Snack",
+              "text": "Greek yogurt 200g + chia 10g + 1 fruit",
+              "kcal": 220,
+              "protein": 18
+            },
+            {
+              "slot": "",
+              "time": "8:00 PM",
+              "meal": "Dinner",
+              "text": "Tofu stir fry 200g + 2 chapati + masoor dal",
+              "kcal": 500,
+              "protein": 46
+            }
+          ],
+          "note": "",
+          "totals": {
+            "kcal": 1940,
+            "protein": 152
+          }
+        }
+      ]
+    }
+  ]
+}

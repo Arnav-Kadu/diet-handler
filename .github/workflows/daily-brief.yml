@@ -1,0 +1,47 @@
+name: Daily diet brief
+
+# Posts a GitHub issue each morning with today's meals, and on order days
+# (per your cadence) the Blinkit perishable list + a copy-paste prompt for the
+# blinkit-mcp server. The actual paid order is placed by you locally — see README.
+
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 01:30 UTC = 07:00 IST daily
+  workflow_dispatch:        # manual "Run workflow" button
+    inputs:
+      date:
+        description: "Override date (YYYY-MM-DD), blank = today IST"
+        required: false
+      force_order:
+        description: "Include the Blinkit order even if not an order day"
+        type: boolean
+        default: false
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate brief
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.date }}" ]; then ARGS="$ARGS --date ${{ inputs.date }}"; fi
+          if [ "${{ inputs.force_order }}" = "true" ]; then ARGS="$ARGS --force-order"; fi
+          PYTHONPATH=src python -m diet_planner brief $ARGS
+
+      - name: Open reminder issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE=$(cat output/brief_title.txt)
+          gh issue create --title "$TITLE" --body-file output/brief.md --label diet-reminder \
+            || gh issue create --title "$TITLE" --body-file output/brief.md

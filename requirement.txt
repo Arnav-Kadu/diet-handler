@@ -1,0 +1,67 @@
+User Profile
+
+Height: 6'1" (185 cm), Weight: 102 kg, Target: 92 kg
+Based in Nagpur, India
+Full vegetarian (no meat, no fish)
+
+
+🏋️ Gym Schedule
+
+Gym: Monday to Sunday, 8:30 AM – 11:30 AM
+Training type: Strength + cardio
+Saturday: Rest day (no gym)
+Pre-workout: Black coffee / green tea only (0 kcal)
+
+
+🍽️ Diet Structure
+
+Calories: ~2000 kcal/day (1000 kcal deficit from 3000 maintenance)
+Protein: ~200g/day
+Fat: 50–60g/day, Carbs: 150–180g/day
+Eating window: 11:30 AM – 8:00 PM (natural ~16:8 daily)
+Saturday: Full 16:8 fast, eat window 12 PM – 8 PM only
+
+Daily meal timing:
+
+Pre-gym (6:30–8 AM): Black coffee / green tea only
+Post-gym / Meal 1 (11:30 AM): High protein recovery meal (40–50g protein priority)
+Lunch (2:30 PM): Balanced — dal + rice + veg/paneer/tofu
+Snack (5:30 PM): Light, high protein
+Dinner (8:00 PM): Last meal, lower carb, higher protein
+
+
+🥗 Food Preferences & Restrictions
+
+Soya chunks: Max 30–40g dry per meal (not a fan of large quantities)
+Protein sources used: Greek yogurt, whey protein, paneer (low fat), tofu (firm), soya chunks (small qty), moong dal, masoor dal, rajma, chickpeas, besan, toned milk
+Cooking method: Air fryer heavily used
+No meat, no fish, no eggs (pure vegetarian)
+
+
+📦 Shopping Preference
+
+Preferred apps: Blinkit, Zepto (for fresh/daily), D-Mart / Big Bazaar (bulk dry goods monthly)
+Budget: ~₹10,000/month
+Blinkit MCP / Amazon India MCP: Not available yet — no Claude integration exists for Indian grocery apps
+
+
+📄 What Was Built
+
+A full 4-week gym-adjusted vegetarian fat loss DOCX with:
+
+All 4 weeks, 7 days each, 5 meals per day
+Post-gym recovery meal as Meal 1 at 11:30 AM
+Saturday marked as rest + fast day
+Color-coded meal tables, tips page, progress tracker
+Soya at 30–40g dry (reduced from original 100g)
+Protein compensation via extra dal / paneer / tofu where soya was reduced
+
+
+
+
+💡 App Idea (for Claude Code)
+
+Build a daily meal planner app using this diet data
+Ideally: shows today's meals, timings, macros
+Stretch goal: generate a daily Blinkit-ready shopping list of fresh ingredients needed that day
+MCP shopping cart automation not possible yet for Indian apps — workaround is a copyable ingredient list per day

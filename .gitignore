@@ -1,0 +1,20 @@
+# Generated output
+/output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Editor / OS
+.claude/
+.vscode/
+.idea/
+
+# Original DOCX lives under data/; ignore a stray copy at repo root
+/Gym_Adjusted_4Week_VegFatLoss_Plan.docx
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "name": "Vedant",
+  "start_date": "2026-06-15",
+  "order_cadence_days": 3,
+  "blinkit": {
+    "phone": "",
+    "location": "Nagpur",
+    "address_hint": ""
+  }
+}
