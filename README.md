@@ -14,6 +14,13 @@
 > So this repo ended up as a **diet tracker + shopping-list/cart builder**, not an
 > auto-orderer. The planning is automatic; the actual ordering still has manual steps.
 > Given that, ordering by hand is honestly about as easy. Kept here for reference.
+>
+> **What works vs what doesn't:**
+> - ✅ **Local setup works** — run it on your machine to build the cart, then pay in
+>   the app. Use it **directly and locally** (see [Placing the order](#placing-the-order)).
+> - ❌ **The GitHub setup does not order for you** — a cloud runner can't log in, can't
+>   get your OTP, and can't approve UPI. **Don't try to automate ordering via GitHub.**
+>   (The daily-reminder workflow still works, but ordering must be done locally.)
 
 Tracks where you are in a **4-week vegetarian fat-loss plan** and auto-builds a
 **Blinkit perishable order** for the next few days — the paneer, tofu, Greek
